@@ -1,0 +1,1 @@
+All Bookshelf plugins exist at `config/bookshelf.js`. To add a new plugin, such as `bookshelf-json-columns`, use `yarn` to install the plugin, then `require` that plugin where the other plugins are imported. Don't forget to register the plugin by using `bookshelf.plugin(myFancyPlugin)`!
