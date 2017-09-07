@@ -1,3 +1,3 @@
 All Bookshelf plugins exist at `config/bookshelf.js`. To add a new plugin, such as `bookshelf-json-columns`, use `yarn` to install the plugin, then `require` that plugin where the other plugins are imported. Don't forget to register the plugin by using `bookshelf.plugin(myFancyPlugin)`!
 
-Note that some plugins, such as `good`, actually has its own configuration, which can be found at `config/good.js`. The differences here are that `good` belongs to the Hapi configuration, whereas `bookshelf-paranoia` belong to Bookshelf itself.
+Note that some plugins, such as `good`, actually have their own configuration, which can be found at `config/good.js`. The differences here are that `good` belongs to the Hapi configuration, whereas `bookshelf-paranoia` belong to Bookshelf itself.
