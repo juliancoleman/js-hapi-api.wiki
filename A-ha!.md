@@ -1,0 +1,1 @@
+This page is for those moments that you spend hours trying to figure something out, only to make a miraculous discovery about how Hapi doesn't actually support promises, but you learn that you can `Bluebird.promisifyAll()` instead! Or... at least, that's just one example.
